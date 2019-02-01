@@ -1,7 +1,7 @@
 ## 0. Summary:
-1. How to install particles.js
-2. How to customize it
-3. Functions list
+1. [How to install particles.js](1-how-to-install-particlejs)
+2. [How to customize it](2-how-to-customize-it)
+3. [Functions list](3-functions-list)
 
 ## 1. How to install particle.js
 
