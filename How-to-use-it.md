@@ -1,0 +1,112 @@
+## 0. Summary:
+1. How to install particles.js
+2. How to customize it
+3. Functions list
+
+## 1. How to install particle.js
+
+- Download the [lastest version](https://github.com/N3ROO/particles.js).
+- Include the script in your HTML.
+```html
+<script src="path/particles.js"></script>
+<!-- or -->
+<script src="path/particles.min.js"></script>
+```
+
+- Add a canvas in a container where you want the particle background to be. The canvas will automatically be scaled with the parent container.
+```html
+<!-- Here, the canvas will fit the <div> container -->
+<div>
+    <canvas id="canvas-id"></canvas>
+</div>
+```
+
+- Execute the script. If you don't know where to put this, put it just before the `</body>` tag.
+```html
+<script>
+    (function() {
+        let particlesHandler = new ParticlesHandler("particles-canvas");
+        particlesHandler.start();
+    })();
+</script>
+```
+
+## 2. How to customize it
+
+To simplify the customization, we use an object written this way :
+
+```javascript
+let settings = {
+    // Handler settings (-1 = default)
+    amount: -1, // number of particles
+    tolerance: -1, // distance from which lines will be drawn
+    lineWidth: -1, // width of the lines between particles
+
+    // Particles settings (random between min and max)
+    // the size of a particle
+    sizeMin: -1,
+    sizeMax: -1,
+    // position of a particle
+    positionXMin: -1,
+    positionXMax: -1,
+    positionYMin: -1,
+    positionYMax: -1,
+    // speed of a particle
+    speedMin: -1,
+    speedMax: -1, 
+    // direction of a particle (in radians)
+    directionMin: -1,
+    directionMax: -1,
+    // color of a particle (HSL color from 0 to 360)
+    colorMin: -1,
+    colorMax: -1,
+
+    // Interaction settings (if the mouse goes in or out of the canvas)
+    multiplierIn: -1, // multiplier if the mouse is in the canvas
+    multiplierOut: -1 // multiplier if the mouse is out of the canvas
+};
+```
+
+Then, add it to the ParticleHandler constructor :
+```javascript
+    let settings = { }; // customize everything in here
+    let particlesHandler = new ParticlesHandler("particles-canvas", settings);
+    particlesHandler.start();
+```
+
+**Setting**|**Description**
+:-----:|:-----:
+amount|The amount of particles
+tolerance|Distance from which lines between particles will be drawn (in pixels)
+lineWidth|Width of the lines between particles (in pixels)
+sizeMin|The minimum size of a particle (radius in pixels)
+sizeMax|The maximum size of a particle (radius in pixels)
+positionXMin|The minimum X position for a particle (in pixels)
+positionXMax|The maximum X position for a particle (in pixels)
+positionYMin|The minimum Y position for a particle (in pixels)
+positionYMax|The maximum X position for a particle (in pixels)
+speedMin|The minimum speed of a particle (in pixels per animation request)
+speedMax|The maximum speed of a particle (in pixels per animation request)
+directionMin|The minimum direction of a particle (in radians)
+directionMax|The maximum direction of a particle (in radians)
+colorMin|The minimum color of a particle (HSL color from 0 to 360)
+colorMax|The maximum color of a particle (HSL color from 0 to 360)
+multiplierIn|The minimum multiplier of a particle (when the mouse is over)
+multiplierOut|The maximum multiplier of a particle (when the mouse is out)
+
+Things to know :
+- **Default value** : If you want the default value, leave "-1" to the setting concerned.
+- **Multiplier** : It is used to give a "dynamic" look to the particles. You can change the effects when the mouse is in or out of the canvas.
+- **Colors** : Initially, the color of all the particles is white since their luminosity is set to 100%. But further is the multiplier from 1.0, darker the particles are. So the particle colors can be seen when the mouse is over the canvas. This feature will be customizable in the next versions.
+
+## 3. Function list
+
+Here is the list of all the functions that you can you. Do not use other functions nor class variable without knowing what it does, since it could generate issues.
+
+**Function**|**Description**
+:-----:|:-----:
+ParticlesHandler(canvas-id, settings)|It creates the class attributes
+start()|If first call : it initializes the particles with the settings (if set), and starts the loop. Otherwise it resumes the loop.
+stop()|It stops the loop (all the particles are frozen)
+
+Go to the Developer documentation page to get details about every function.
