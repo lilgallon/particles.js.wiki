@@ -2,6 +2,7 @@
 1. [How to install particles.js](How-to-use-it#1-how-to-install-particlejs)
 2. [How to customize it](How-to-use-it#2-how-to-customize-it)
 3. [Function list](How-to-use-it#3-function-list)
+4. [Troubleshooting](How-to-use-it#4-troubleshooting)
 
 ## 1. How to install particle.js
 
@@ -111,4 +112,11 @@ stop()|It stops the loop (all the particles are frozen)
 setMultiplierIn(multiplierIn)|Change multiplier when the mouse is in the canvas.
 setMultiplierOut(multiplierOut)|Change multiplier when the mouse out of the canvas.
 
-Go to the Developer documentation page to get details about every function.
+## 4. Troubleshooting
+
+To troubleshoot, use verbose = true in the ParticlesHandler constructor. If you do not have a settings variable, put undefined instead.
+```javascript
+let particlesHandler = new particlesHandler("canvas-id", settings, true);
+```
+
+Everything will be written in your browser console. If an error occurred, everything will be explained.
