@@ -108,5 +108,7 @@ Here is the list of all the functions that you can you. Do not use other functio
 ParticlesHandler(canvas-id, settings)|It creates the class attributes
 start()|If first call : it initializes the particles with the settings (if set), and starts the loop. Otherwise it resumes the loop.
 stop()|It stops the loop (all the particles are frozen)
+setMultiplierIn(multiplierIn)|Change multiplier when the mouse is in the canvas.
+setMultiplierOut(multiplierOut)|Change multiplier when the mouse out of the canvas.
 
 Go to the Developer documentation page to get details about every function.
