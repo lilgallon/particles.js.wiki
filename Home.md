@@ -1,12 +1,13 @@
+![header](https://n3roo.github.io/img/particles-js.png)
+![tag](https://img.shields.io/github/tag/n3roo/particles.js.svg)
+![opissues](https://img.shields.io/github/issues/n3roo/particles.js.svg)
+![clissues](https://img.shields.io/github/issues-closed/n3roo/particles.js.svg)
+![downloads](https://img.shields.io/github/downloads/n3roo/particles.js/total.svg)
+![license](https://img.shields.io/github/license/n3roo/particles.js.svg)
+
 ## Welcome to the particles.js wiki!
-![tag](https://img.shields.io/github/tag/n3roo/nero-engine.svg)
-![size](https://img.shields.io/github/size/:user/:repo/:path.svg)
-![issues](https://img.shields.io/github/issues/n3roo/nero-engine.svg)
-![license](https://img.shields.io/github/license/n3roo/nero-engine.svg)
 
-> TODO: preview image
-
-[particles.js](https://github.com/N3ROO/particles.js) is a simple and lightweight script to make your website look sexy with a particle background. On this wiki you will find how to use it as a user, and a developer documentation to know how it works.
+[particles.js](https://github.com/N3ROO/particles.js) is a simple and lightweight script to make your website look sexy with a particle background. On this wiki you will only find developer documentation.
 
 ## Contribution
 
